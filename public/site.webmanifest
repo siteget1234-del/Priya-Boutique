@@ -1,0 +1,9 @@
+{
+  "name": "प्रिया ब्युटिक",
+  "short_name": "Priya Boutique",
+  "description": "साडी व ब्लाऊज होलसेल मॅन्युफॅक्चरर, इचलकरंजी",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FCFBF8",
+  "theme_color": "#5C162E"
+}
